@@ -1,0 +1,222 @@
+Build a modern web-based application called "Incorp" using React.js, TailwindCSS, and Supabase. This is a comprehensive Distribution & Inventory Management System designed for efficient business operations.
+Tech Stack
+•	React.js with hooks and functional components for UI
+•	TailwindCSS for modern, responsive styling
+•	Supabase for backend database and authentication
+•	React Router for client-side routing
+•	React Query/TanStack Query for server state management
+•	Zustand or Context API for client state management
+•	Recharts or Chart.js for data visualization
+•	React Hook Form with Zod for form validation
+Core Modules & Navigation
+Sidebar Navigation Structure
+•	Dashboard - Analytics and KPI overview
+•	Inventory - Product and stock management
+•	Customers - Customer relationship management
+•	Products - Product catalog management
+•	Orders - Order processing and management
+•	Invoices - Invoice generation and tracking
+•	Reports - Business intelligence and reporting
+Detailed Module Specifications
+1. Dashboard Module
+Purpose: Provide executive overview with real-time business metrics
+Features:
+•	Interactive Charts & Visualizations: 
+o	Revenue trends (Line chart)
+o	Top-selling products (Bar chart)
+o	Customer distribution (Pie chart)
+o	Monthly sales comparison (Area chart)
+o	Inventory turnover rates (Doughnut chart)
+•	Key Performance Indicators (KPIs): 
+o	Total Products with trend indicators
+o	Total Active Customers
+o	Monthly Revenue with growth percentage
+o	Pending Orders count
+o	Low Stock Alerts
+o	Outstanding Credits/Receivables
+o	Profit Margins
+•	Quick Actions Panel: 
+o	Create new invoice
+o	Add new customer
+o	Generate reports
+o	Stock alerts management
+2. Inventory Management Module
+Purpose: Comprehensive stock and inventory control
+Features:
+•	Product Catalog Management: 
+o	Hierarchical category organization
+o	Brand-wise product grouping
+o	Pricing tiers and discounts
+•	Stock Operations: 
+o	Real-time stock tracking
+o	Expiry date monitoring
+o	Stock adjustment entries
+o	Transfer between locations
+o	Minimum stock level alerts
+3. Customer Management Module
+Purpose: Complete customer relationship and credit management
+Features:
+•	Customer Profiles: 
+o	Detailed contact information
+o	Multiple addresses (billing/shipping)
+o	Credit limits and terms
+o	Customer categorization (VIP, Regular, Wholesale)
+o	Purchase history and patterns
+•	Credit Management: 
+o	Credit limit monitoring
+o	Payment terms tracking
+o	Aging analysis (30/60/90 days)
+o	Credit hold functionality
+o	Payment reminders and notifications
+•	Customer Analytics: 
+o	Purchase frequency analysis
+o	Lifetime value calculations
+o	Preferred products tracking
+o	Communication history log
+4. Products Module
+Purpose: Master product catalog and pricing management
+Features:
+•	Product Information Management: 
+o	Detailed product specifications
+o	Multiple images and documents
+o	Variant management (size, color, etc.)
+o	Supplier information
+o	Product prize
+ 
+5. Orders Module
+Purpose: Complete order lifecycle management
+Features:
+•	Order Processing: 
+o	
+o	Backorder management
+o	Order modification capabilities
+•	Integration Features: 
+o	Automatic inventory allocation
+o	Customer credit verification
+o	Pick list generation
+6. Invoicing Module
+Purpose: Professional invoice generation and management and I can print the invoiceass well
+Features:
+•	Invoice Creation: 
+o	Itemized billing with quantities
+o	Tax calculations (GST/VAT support)
+o	Discount applications
+o	Multi-currency support
+o	Payment terms specification
+•	Invoice Management: 
+o	Template customization
+o	Batch printing capabilities
+o	Email delivery system
+o	Payment tracking
+o	Credit note generation
+•	Customer Integration: 
+o	Real-time customer addition
+o	Credit limit validation
+o	Payment history access
+o	Customer-specific pricing
+7. Reports Module
+Purpose: Comprehensive business intelligence and analytics
+Features:
+•	Inventory Reports: 
+o	Stock valuation reports
+o	Movement analysis (fast/slow moving)
+o	Category-wise performance
+o	Vendor performance analysis
+o	Reorder point recommendations
+•	Financial Reports: 
+o	Profit & Loss by product/category
+o	Cash flow analysis
+o	Customer-wise profitability
+o	Tax reports and compliance
+o	Commission calculations
+•	Customer Reports: 
+o	Customer ledger statements
+o	Aging reports with drill-down
+o	Purchase pattern analysis
+o	Customer profitability ranking
+o	Payment behavior analysis
+
+o	Export capabilities (PDF, Excel, CSV)
+Database Schema (Supabase)
+Core Tables Structure:
+sql
+-- Users and Authentication (handled by Supabase Auth)
+-- Companies/Organizations
+-- Products (with categories, brands, variants)
+-- Customers (with addresses, credit terms)
+-- Inventory (stock levels, locations, movements)
+-- Orders (with line items, status tracking)
+-- Invoices (with payments, credits)
+-- Suppliers and Purchase Orders
+-- Settings and Configurations
+UI/UX Design Guidelines
+Layout Architecture:
+•	Responsive Design: Mobile-first approach with breakpoints
+•	Sidebar Navigation: Collapsible with icons and labels
+•	Header: Search, notifications, user profile, settings
+•	Main Content: Dynamic routing with breadcrumbs
+•	Footer: System status, version info, support links
+Component Standards:
+•	Data Tables: 
+o	Sortable columns with search/filter
+o	Pagination with configurable page sizes
+o	Row selection and bulk actions
+o	Export functionality
+o	Responsive stacking for mobile
+•	Forms: 
+o	Real-time validation with clear error messages
+o	Auto-save functionality for long forms
+o	Progress indicators for multi-step processes
+o	Keyboard navigation support
+•	Modals & Dialogs: 
+o	Confirmation dialogs for destructive actions
+o	Loading states and progress indicators
+o	Responsive sizing and positioning
+o	Keyboard escape and overlay click handling
+Visual Design System:
+•	Color Palette: Professional blues and grays with accent colors
+•	Typography: Clear hierarchy with readable fonts (Inter/Roboto)
+•	Spacing: Consistent margin/padding using TailwindCSS scale
+•	Shadows & Borders: Subtle depth with modern card designs
+•	Icons: Consistent icon library (Heroicons/Lucide React)
+Performance & Optimization
+Frontend Optimization:
+•	Code splitting by routes and components
+•	Lazy loading for images and non-critical components
+•	Memoization for expensive calculations
+•	Virtual scrolling for large data sets
+•	Progressive Web App (PWA) capabilities
+Backend Integration:
+•	Efficient Supabase queries with proper indexing
+•	Real-time subscriptions for live data updates
+•	Optimistic updates for better user experience
+•	Proper error handling and retry mechanisms
+•	Caching strategies for frequently accessed data
+Security Considerations
+•	Authentication: Supabase Auth with MFA support
+•	Authorization: Row Level Security (RLS) policies
+•	Data Validation: Client and server-side validation
+•	Audit Trails: Track all critical business operations
+•	Backup Strategy: Regular database backups and versioning
+Development Phases
+Phase 1: Foundation Setup
+•	Project scaffolding with Vite/Create React App
+•	TailwindCSS configuration and design system
+•	Supabase project setup and basic schema
+•	Authentication implementation
+•	Basic routing and navigation
+Phase 2: Core Modules
+•	Dashboard with mock data and charts
+•	Basic CRUD operations for products and customers
+•	Simple inventory tracking
+•	Form components and validation
+Phase 3: Advanced Features
+•	Complete invoicing system
+•	Advanced reporting with filters
+•	Real-time updates and notifications
+•	Advanced inventory features
+Phase 4: Polish & Deployment
+•	Performance optimization
+•	Testing and quality assurance
+•	Deployment configuration
+•	User training and documentation
